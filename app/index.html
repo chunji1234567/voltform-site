@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Voltform app</title>
+<meta name="description" content="Download Voltform for iPhone or Android.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Download QR on the charger nameplate (fixed for every unit): sends the
+     phone to its own store; other devices see both buttons. -->
+<script>
+  (function () {
+    var ios = 'https://apps.apple.com/app/id6841438684';
+    var play = 'https://play.google.com/store/apps/details?id=com.voltform.app';
+    var ua = navigator.userAgent || '';
+    var iPadOS = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+    if (/iPhone|iPad|iPod/.test(ua) || iPadOS) location.replace(ios);
+    else if (/Android/.test(ua)) location.replace(play);
+  })();
+</script>
+<style>
+  :root { --bg:#090d1b; --ink:#eef2fb; --muted:#9aa6c2; --green:#70eda7; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:var(--bg); text-align:center; padding:24px; box-sizing:border-box; }
+  img { width:72px; height:72px; border-radius:16px; }
+  h1 { font-size:26px; margin:16px 0 8px; }
+  p { color:var(--muted); margin:0 0 24px; }
+  .stores { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .btn { display:inline-flex; flex-direction:column; justify-content:center; min-width:180px; padding:10px 20px; border-radius:12px; text-decoration:none; color:var(--ink); background:#000; border:1px solid #3a4566; }
+  .btn small { font-size:11px; color:var(--muted); }
+  .btn strong { font-size:18px; line-height:1.2; }
+  .btn:hover { border-color:var(--green); }
+</style>
+</head>
+<body>
+<main>
+  <img src="/apple-touch-icon.png" alt="Voltform">
+  <h1>Get the Voltform app</h1>
+  <p>Choose your phone's store.</p>
+  <div class="stores">
+    <a class="btn" href="https://apps.apple.com/app/id6841438684"><small>Download on the</small><strong>App Store</strong></a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.voltform.app"><small>Get it on</small><strong>Google Play</strong></a>
+  </div>
+</main>
+</body>
+</html>
