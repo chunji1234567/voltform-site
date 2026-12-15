@@ -115,7 +115,7 @@ $('#print').onclick = () => window.print();
 const form = $('#enquiry');
 const statusLine = form.querySelector('[role=status]');
 const originalStatus = statusLine.textContent;
-const companyMail = 'support@voltform.app';
+const companyMail = 'marketing@voltform.app';
 function message() {
   const fields = new FormData(form);
   const value = name => fields.get(name).trim() || 'To be confirmed';
